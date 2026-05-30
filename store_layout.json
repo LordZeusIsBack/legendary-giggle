@@ -1,0 +1,79 @@
+{
+  "STORE_BLR_002": {
+    "store_name": "Apex Retail - Bangalore Indiranagar",
+    "city": "Bangalore",
+    "open_hours": "09:00-22:00",
+    "cameras": {
+      "CAM_ENTRY_01": {
+        "type": "ENTRY_EXIT",
+        "zones_covered": []
+      },
+      "CAM_FLOOR_01": {
+        "type": "MAIN_FLOOR",
+        "zones_covered": ["SKINCARE", "COSMETICS", "FRAGRANCE"]
+      },
+      "CAM_BILLING_01": {
+        "type": "BILLING",
+        "zones_covered": ["BILLING_ZONE"]
+      }
+    },
+    "zones": {
+      "SKINCARE": {
+        "name": "Skincare Zone",
+        "sku_zone": "MOISTURISER",
+        "polygon": [[100, 100], [400, 100], [400, 500], [100, 500]]
+      },
+      "COSMETICS": {
+        "name": "Cosmetics Zone",
+        "sku_zone": "LIPSTICK",
+        "polygon": [[400, 100], [700, 100], [700, 500], [400, 500]]
+      },
+      "FRAGRANCE": {
+        "name": "Fragrance Zone",
+        "sku_zone": "PERFUME",
+        "polygon": [[700, 100], [1000, 100], [1000, 500], [700, 500]]
+      },
+      "BILLING_ZONE": {
+        "name": "Billing Counter & Queue Area",
+        "sku_zone": "CHECKOUT",
+        "polygon": [[100, 500], [1000, 500], [1000, 800], [100, 800]]
+      }
+    }
+  },
+  "STORE_DEL_001": {
+    "store_name": "Apex Retail - Delhi Connaught Place",
+    "city": "Delhi",
+    "open_hours": "10:00-21:30",
+    "cameras": {
+      "CAM_ENTRY_02": {
+        "type": "ENTRY_EXIT",
+        "zones_covered": []
+      },
+      "CAM_FLOOR_02": {
+        "type": "MAIN_FLOOR",
+        "zones_covered": ["ELECTRONICS", "APPAREL"]
+      },
+      "CAM_BILLING_02": {
+        "type": "BILLING",
+        "zones_covered": ["BILLING_ZONE"]
+      }
+    },
+    "zones": {
+      "ELECTRONICS": {
+        "name": "Electronics",
+        "sku_zone": "GADGETS",
+        "polygon": [[0, 0], [500, 0], [500, 500], [0, 500]]
+      },
+      "APPAREL": {
+        "name": "Apparel",
+        "sku_zone": "CLOTHING",
+        "polygon": [[500, 0], [1000, 0], [1000, 500], [500, 500]]
+      },
+      "BILLING_ZONE": {
+        "name": "Billing",
+        "sku_zone": "CHECKOUT",
+        "polygon": [[0, 500], [1000, 500], [1000, 1000], [0, 1000]]
+      }
+    }
+  }
+}
